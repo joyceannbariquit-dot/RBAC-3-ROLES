@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,7 @@
 </head>
 <body>
   <h1>Login</h1>
+
   <form id="login-form">
     <p>
       <label>
@@ -14,32 +16,41 @@
         <input id="username" name="username" autocomplete="username" required>
       </label>
     </p>
+
     <p>
       <label>
         Password
         <input id="password" name="password" type="password" autocomplete="current-password" required>
       </label>
     </p>
+
     <button type="submit">Login</button>
   </form>
+
   <p id="message" role="status"></p>
+
   <script src="js/auth.js"></script>
+
   <script>
     const savedSession = getSession();
+
     if (savedSession) {
       openDashboard(savedSession.role);
     }
 
     function openDashboard(role) {
-      if (role === "admin") {
-        window.location.href = "dashboard/admin-dashboard.html";
-      } else {
-        window.location.href = "dashboard/staff-dashboard.html";
+      const dashboards = {
+        admin: "dashboard/admin-dashboard.html",
+        staff: "dashboard/staff-dashboard.html",
+        customer: "dashboard/customer-dashboard.html"
+      };
+
+      if (dashboards[role]) {
+        window.location.href = dashboards[role];
       }
     }
 
-    document.getElementById("login-form").addEventListener("submit", function (event) {
-      // Keep the form from reloading the page.
+    document.getElementById("login-form").addEventListener("submit", function(event) {
       event.preventDefault();
 
       const username = document.getElementById("username").value.trim();

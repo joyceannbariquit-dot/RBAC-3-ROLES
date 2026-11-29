@@ -1,8 +1,13 @@
+
 function login(username, password) {
   let role;
 
   if (username === "admin" && password === "admin123") {
     role = "admin";
+  } else if (username === "staff" && password === "staff123") {
+    role = "staff";
+  } else if (username === "customer" && password === "customer123") {
+    role = "customer";
   } else {
     return null;
   }
@@ -20,11 +25,15 @@ function getSession() {
 
   try {
     const session = JSON.parse(savedSession);
-    if (session && session.role === "admin") {
+
+    if (
+      session &&
+      ["admin", "staff", "customer"].includes(session.role)
+    ) {
       return session;
     }
   } catch {
-    // If the saved text isn't valid JSON, treat it as signed out.
+    
   }
 
   return null;
@@ -32,14 +41,18 @@ function getSession() {
 
 function requireRole(role) {
   const session = getSession();
+
   if (!session) {
     window.location.href = "../index.html";
   } else if (session.role !== role) {
-    if (session.role === "admin") {
-      window.location.href = "admin-dashboard.html";
-    } else {
-      return null;
-    }
+    const dashboards = {
+      admin: "admin-dashboard.html",
+      staff: "staff-dashboard.html",
+      customer: "customer-dashboard.html"
+    };
+
+    window.location.href =
+      dashboards[session.role] || "../index.html";
   }
 }
 

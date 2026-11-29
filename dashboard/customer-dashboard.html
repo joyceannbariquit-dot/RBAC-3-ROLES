@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Dashboard</title>
+</head>
+<body>
+  <h1>Customer Dashboard</h1>
+  <p>Welcome, Customer!</p>
+
+  <button onclick="logout()">Logout</button>
+
+  <script src="../js/auth.js"></script>
+  <script>
+    requireRole("customer");
+  </script>
+</body>
+</html>
