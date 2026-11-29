@@ -1,18 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <p>Role: admin</p>
-  <h1>Welcome to the Admin Dashboard</h1>
-  <button id="logout" type="button">Logout</button>
-  <script src="../js/auth.js"></script>
-  <script>
-    requireRole("admin");
-    document.getElementById("logout").addEventListener("click", logout);
-  </script>
+
+    <div class="dashboard-container admin-theme">
+        <div class="dashboard-card">
+
+            <div class="dashboard-logo">ADMIN</div>
+
+            <h1>Admin Dashboard</h1>
+            <p>Welcome, Administrator!</p>
+
+            <div class="role-info">
+                <strong>Role:</strong> Administrator
+            </div>
+
+            <button onclick="logout()">Logout</button>
+
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script>
+        requireRole("admin");
+    </script>
+
 </body>
 </html>

@@ -1,0 +1,211 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+}
+
+/* LOGIN PAGE */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #4c1d95, #2563eb);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    background: #6d28d9;
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.login-card h1 {
+    text-align: center;
+    color: #312e81;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6d28d9;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #6d28d9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#message {
+    text-align: center;
+    color: red;
+    margin-top: 15px;
+}
+
+.footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* ALL DASHBOARDS */
+
+.dashboard-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.dashboard-card h1 {
+    margin-bottom: 12px;
+}
+
+.dashboard-card p {
+    color: #777;
+    margin: 15px 0 25px;
+}
+
+.dashboard-logo {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.role-info {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+/* ADMIN - PURPLE */
+
+.admin-theme {
+    background: linear-gradient(135deg, #ede9fe, #c4b5fd);
+}
+
+.admin-theme .dashboard-logo,
+.admin-theme button {
+    background: #6d28d9;
+}
+
+.admin-theme h1 {
+    color: #6d28d9;
+}
+
+.admin-theme .role-info {
+    background: #ede9fe;
+    color: #4c1d95;
+}
+
+/* STAFF - BLUE */
+
+.staff-theme {
+    background: linear-gradient(135deg, #dbeafe, #93c5fd);
+}
+
+.staff-theme .dashboard-logo,
+.staff-theme button {
+    background: #2563eb;
+}
+
+.staff-theme h1 {
+    color: #1d4ed8;
+}
+
+.staff-theme .role-info {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+/* CUSTOMER - TEAL */
+
+.customer-theme {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+}
+
+.customer-theme .dashboard-logo,
+.customer-theme button {
+    background: #0f766e;
+}
+
+.customer-theme h1 {
+    color: #0f766e;
+}
+
+.customer-theme .role-info {
+    background: #ccfbf1;
+    color: #115e59;
+}

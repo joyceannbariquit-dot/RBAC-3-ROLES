@@ -1,18 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Staff Dashboard</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <p>Role: staff</p>
-  <h1>Welcome to the Staff Dashboard</h1>
-  <button id="logout" type="button">Logout</button>
-  <script src="../js/auth.js"></script>
-  <script>
-    requireRole("staff");
-    document.getElementById("logout").addEventListener("click", logout);
-  </script>
+
+    <div class="dashboard-container staff-theme">
+        <div class="dashboard-card">
+
+            <div class="dashboard-logo">STAFF</div>
+
+            <h1>Staff Dashboard</h1>
+            <p>Welcome, Staff Member!</p>
+
+            <div class="role-info">
+                <strong>Role:</strong> Staff
+            </div>
+
+            <button onclick="logout()">Logout</button>
+
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+    <script>
+        requireRole("staff");
+    </script>
+
 </body>
 </html>
